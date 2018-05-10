@@ -21,5 +21,3 @@
 > 工具箱：[CNKI翻译助手](http://dict.cnki.net/)
 > 工具箱：[eyeplorer](http://eyeplorer.com/show/)展示维基百科中的网页关联，圆圈越大，相关度越高。
 
-
-``
